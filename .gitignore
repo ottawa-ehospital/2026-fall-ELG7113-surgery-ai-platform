@@ -1,0 +1,32 @@
+# environment variables & secrets
+.env
+.env.*
+!.env.example
+
+# local database files
+*.db
+*.sqlite3
+
+# Python & backend generated files
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+uploads/
+backend/uploads/
+.venv/
+venv/
+env/
+
+# Frontend / Node dependencies & builds
+node_modules/
+dist/
+.next/
+out/
+
+# IDE, OS & configuration files
+.DS_Store
+.dart_tool/
+.idea/
+.vscode/
+build/

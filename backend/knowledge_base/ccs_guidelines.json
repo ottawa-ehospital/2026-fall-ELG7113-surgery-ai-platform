@@ -1,0 +1,30 @@
+[
+  {
+    "id": "CCS-GEN-001",
+    "category": "Diagnostic & Imaging Integrity",
+    "topic": "Mandatory Imaging Verification",
+    "rule": "Every surgical plan must explicitly reference or require anatomical imaging validation (e.g., CT Scan, Echocardiogram, Angiography) prior to procedural execution.",
+    "source": "Canadian Cardiovascular Society (CCS) / CADTH Standards"
+  },
+  {
+    "id": "CCS-GEN-002",
+    "category": "Risk-Informed Modality Selection",
+    "topic": "Surgical Risk Stratification",
+    "rule": "The recommended procedural modality (Open, Minimally Invasive, Robotic, Transcatheter) must logically align with the patient's age, operational risk score (STS score), and ejection fraction.",
+    "source": "CCS / Health Canada Guidelines"
+  },
+  {
+    "id": "CCS-GEN-003",
+    "category": "Anatomical & Hemodynamic Safety Screening",
+    "topic": "Anatomical & Vascular Hazards",
+    "rule": "The plan must identify patient-specific vascular or anatomical risks and specify appropriate intraoperative monitoring (e.g., TEE, fluoroscopy, ACT target).",
+    "source": "CCS Clinical Practice Guidelines"
+  },
+  {
+    "id": "CCS-GEN-004",
+    "category": "Heart Team & Governance Standard",
+    "topic": "Multidisciplinary Review",
+    "rule": "For high-risk, intermediate, or complex cases, the surgical plan must indicate Heart Team consensus or multi-specialist review in compliance with Canadian Health Quality standards.",
+    "source": "Health Quality Ontario / CCS Position Statement"
+  }
+]

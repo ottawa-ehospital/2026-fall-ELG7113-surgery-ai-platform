@@ -1,0 +1,37 @@
+CANADIAN CARDIOVASCULAR SOCIETY (CCS) & CADTH CLINICAL PRACTICE GUIDELINES
+MANAGEMENT AND INTERVENTION FOR SEVERE AORTIC STENOSIS (AS)
+
+SECTION 1: DIAGNOSTIC CRITERIA FOR SEVERE AORTIC STENOSIS
+Severe aortic stenosis is defined by echocardiographic and hemodynamic measurements:
+- Aortic valve area (AVA) <= 1.0 cm2 (or AVA index <= 0.6 cm2/m2).
+- Mean transvalvular pressure gradient >= 40 mmHg.
+- Peak aortic jet velocity >= 4.0 m/s.
+In patients with low-flow, low-gradient severe AS with reduced Left Ventricular Ejection Fraction (LVEF < 50%), low-dose dobutamine stress echocardiography (DSE) is indicated to differentiate true severe AS from pseudo-severe AS.
+
+SECTION 2: INDICATIONS FOR SURGICAL OR TRANSCATHETER INTERVENTION
+Intervention (TAVI or SAVR) is strongly indicated (Class I) for:
+1. Patients with severe AS who present with symptoms attributable to the valve lesion (angina, syncope, heart failure, exertional dyspnea).
+2. Asymptomatic patients with severe AS who demonstrate a resting LVEF < 50% without another identifiable cause.
+3. Asymptomatic patients with severe AS undergoing other major cardiac surgery (e.g., CABG, ascending aorta repair).
+
+SECTION 3: MODALITY SELECTION PROTOCOL (TAVI VS. SAVR)
+Modality decision must be made by an interdisciplinary Heart Team evaluating patient age, surgical risk scores (EuroSCORE II / STS score), anatomical feasibility, and life expectancy.
+
+Rule CCS-AS-001 (Young / Low Surgical Risk Patients):
+- For patients aged < 75 years AND classified as low surgical risk (EuroSCORE II < 4% or STS score < 4%), Surgical Aortic Valve Replacement (SAVR) or Minimally Invasive RAVR/SAVR is the preferred primary modality due to long-term bioprosthetic tissue durability.
+
+Rule CCS-AS-002 (Elderly / High or Prohibitive Surgical Risk Patients):
+- For patients aged >= 80 years OR those classified as high or prohibitive surgical risk (EuroSCORE II > 8% or STS score > 8%), Transcatheter Aortic Valve Implantation (TAVI / TAVR) is recommended as the primary modality.
+
+Rule CCS-AS-003 (Intermediate Risk & Shared Decision-Making):
+- For patients aged 75 to 79 years OR at intermediate surgical risk (EuroSCORE II 4%-8%), both TAVI and SAVR are valid clinical options. Modality selection must be guided by Heart Team anatomical assessment and patient preference.
+
+SECTION 4: ANATOMICAL EVALUATION & CONTRAINDICATIONS
+- CT Angiography (CTA) of the chest, abdomen, and pelvis is mandatory prior to TAVI to evaluate femoral arterial caliber, tortuosity, and calcification.
+- Patients with Bicuspid Aortic Valve (BAV) morphology require explicit Heart Team anatomical screening due to increased risk of paravalvular leak, asymmetric valve expansion, and aortic root injury.
+- Transfemoral access is the gold-standard primary route for TAVI. Alternative non-transfemoral access (transcarotid, transaortic, subclavian) is restricted to patients with inadequate peripheral vascular caliber.
+
+SECTION 5: POST-PROCEDURAL ANTITHROMBOTIC AND PHARMACOLOGICAL MANAGEMENT
+- Post-TAVI Baseline Protocol: Single Antiplatelet Therapy (SAPT) with Aspirin (81-100 mg daily) is recommended indefinitely for patients without pre-existing baseline indications for oral anticoagulation (OAC). Dual Antiplatelet Therapy (DAPT) is not routinely recommended due to increased bleeding risks without ischemic benefit.
+- Patients with pre-existing Atrial Fibrillation (AF) or other indications for anticoagulation should remain on Oral Anticoagulation (DOAC preferred) as monotherapy post-procedure.
+- Post-SAVR Protocol: Low-dose Aspirin or short-term oral anticoagulation (3 months) depending on biological vs. mechanical valve selection.
